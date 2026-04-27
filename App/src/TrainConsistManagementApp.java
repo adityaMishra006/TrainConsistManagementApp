@@ -20,6 +20,6 @@ public class TrainConsistManagementApp {
         // Display current consist
         System.out.println("Current Train Consist : " + trainConsist);
 
-        System.out.println("\nSystem ready for operations...");
+        System.out.println("\nSystem ready for operations..");
     }
 }
